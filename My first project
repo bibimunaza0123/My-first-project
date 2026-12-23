@@ -1,0 +1,32 @@
+# include<iostream> 
+using namespace std;
+int main () 
+{
+int n; 
+float credit, grade; 
+float total credits=0; 
+float previous credits, previous point;
+cout<<"CGPA calculater"<< endl; 
+cout<<"Enter previous total credit hours:";
+cin>>previous credits; 
+cout<<"Enter previous total grade points:";
+cin>> previous points;
+cout<<Enter no. of course:";
+cin>>n;
+for (int I=1;k=n;I++) 
+{
+cout<<"/ n course "<< I<<endl;
+cout<<" Enter credit hours:";
+cin>>credit;
+cout<<"Enter grade points:";
+cin>>grade;
+total credits+=credit;
+total points+=credit*grade;
+}
+float semester GPA=total points/total credits;
+float overall CGPA=(previous points+total points) /(previous credits+total credits) ;
+cout<<fixed<<set precision (2) ;
+cout<<"/n semester GPA "=<<semester GPA;
+cout<<"/n overall CGPA"=<<overall CGPA;
+return 0;
+}
